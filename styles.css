@@ -1,0 +1,111 @@
+/* CSS Variables */
+:root {
+  --cell-size: 60px;
+  --cell-gap: 5px;
+  --red-color: #e74c3c;
+  --yellow-color: #f1c40f;
+  --empty-color: #ecf0f1;
+  --board-bg: pink;
+  --winner-font-size: 24px;
+}
+
+/* General container styling */
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  font-family: Arial, sans-serif;
+  margin: 0;
+
+  background-image: url("images/back.jpg");
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-attachment: fixed;
+}
+
+.container {
+  text-align: center;
+}
+
+/* Game title styling */
+.game-title {
+  font-family: 'Cursive', 'Segoe Script', sans-serif; /* fancy handwritten style */
+  font-size: 3rem;
+  color: #f8c291;
+  text-shadow: 
+    2px 2px 0 #6a89cc,
+    4px 4px 0 #82ccdd,
+    6px 6px 0 #60a3bc;
+  margin-bottom: 20px;
+  letter-spacing: 2px;
+}
+
+/* Winner announcement */
+#winner {
+  font-size: var(--winner-font-size);
+  margin-bottom: 15px;
+  font-weight: bold;
+}
+
+/* Board styling */
+#board {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--cell-gap);
+  background-color: var(--board-bg);
+  padding: var(--cell-gap);
+  border-radius: 10px;
+  max-width: calc(3 * var(--cell-size) + 2 * var(--cell-gap));
+  margin: auto;
+}
+
+/* Column styling */
+.column {
+  display: flex;
+  flex-direction: column; /* normal order: bottom is at bottom */
+}
+
+
+/* Cell styling */
+.cell {
+  width: var(--cell-size);
+  height: var(--cell-size);
+  background-color: var(--empty-color);
+  border-radius: 50%;
+  margin-bottom: var(--cell-gap);
+  transition: background-color 0.3s ease, transform 0.3s ease, box-shadow 0.3s ease;
+  cursor: pointer;
+}
+
+/* Hover effect */
+.cell:hover {
+  transform: scale(1.1); /* slightly bigger */
+  box-shadow: 0 0 15px rgba(26, 87, 218, 0.3), 0 0 10px rgba(255, 255, 255, 0.3);
+  background-color: #d4e3ea; /* light highlight */
+}
+
+/* Restart button styling */
+#restart {
+  margin-top: 15px;
+  padding: 10px 20px;
+  font-size: 16px;
+  cursor: pointer;
+  border: none;
+  border-radius: 5px;
+  background-color: #2ecc71;
+  color: white;
+  transition: background-color 0.3s;
+}
+
+#restart:hover {
+  background-color: #27ae60;
+}
+
+/* Responsive scaling */
+@media (max-width: 400px) {
+  :root {
+    --cell-size: 40px;
+  }
+}
