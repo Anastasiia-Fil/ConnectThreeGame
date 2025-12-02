@@ -1,0 +1,522 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About - me</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        /* About page specific styles */
+        .about-section {
+            padding: 8rem 0 4rem;
+        }
+
+        .about-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+            align-items: center;
+            padding: 0 1rem;
+        }
+
+        .about-image {
+            position: relative;
+            max-width: 100%;
+            margin: 0 auto;
+        }
+
+        .about-image img {
+            width: 100%;
+            border-radius: 20px;
+            box-shadow: var(--shadow-lg);
+        }
+
+        .about-image::after {
+            content: '';
+            position: absolute;
+            top: 20px;
+            left: 20px;
+            right: -20px;
+            bottom: -20px;
+            border: 2px solid var(--primary-color);
+            border-radius: 20px;
+            z-index: -1;
+        }
+
+        .about-content h2 {
+            font-size: 2.5rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .about-content p {
+            margin-bottom: 1.5rem;
+            color: var(--text-light);
+            line-height: 1.6;
+        }
+
+        .skills-section {
+            padding: 4rem 0;
+            background: var(--background-light);
+        }
+
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 3rem;
+            margin-top: 3rem;
+            padding: 0 1rem;
+        }
+
+        .skill-category {
+            background: white;
+            padding: 2rem;
+            border-radius: 16px;
+            box-shadow: var(--shadow-md);
+        }
+
+        .skill-category h3 {
+            margin-bottom: 1.5rem;
+            color: var(--primary-color);
+        }
+
+        .progress-container {
+            margin-bottom: 1.5rem;
+        }
+
+        .progress-title {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 0.5rem;
+        }
+
+        .progress-bar {
+            width: 100%;
+            height: 8px;
+            background: var(--background-light);
+            border-radius: 4px;
+            overflow: hidden;
+        }
+
+        .progress {
+            height: 100%;
+            background: var(--primary-color);
+            border-radius: 4px;
+            transition: width 1s ease-in-out;
+        }
+
+        .resume-section {
+            padding: 6rem 0;
+            background: linear-gradient(135deg, #f0f5ff 0%, #ffffff 100%);
+            text-align: center;
+        }
+
+        .resume-card {
+            max-width: 800px;
+            margin: 3rem auto;
+            padding: 4rem;
+            background: white;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0, 123, 255, 0.1);
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+            transition: transform 0.3s ease;
+        }
+
+        .resume-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 5px;
+            background: #007bff;
+        }
+
+        .resume-card h3 {
+            font-size: 2rem;
+            margin-bottom: 1.5rem;
+            color: #007bff;
+            font-weight: 600;
+        }
+
+        .resume-card p {
+            font-size: 1.1rem;
+            margin-bottom: 2rem;
+            color: var(--text-light);
+            line-height: 1.6;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .resume-card .btn {
+            padding: 1rem 2rem;
+            font-size: 1.1rem;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.75rem;
+            transition: all 0.3s ease;
+            background: #007bff;
+            color: white;
+            border: none;
+            border-radius: 12px;
+            cursor: pointer;
+            text-decoration: none;
+            font-weight: 500;
+        }
+
+        .resume-card .btn:hover {
+            transform: translateY(-2px);
+            background: #0056b3;
+            box-shadow: 0 5px 15px rgba(0, 123, 255, 0.2);
+        }
+
+        .resume-card .btn i {
+            font-size: 1.2rem;
+        }
+
+        @media (max-width: 768px) {
+            .about-grid {
+                grid-template-columns: 1fr;
+                gap: 2rem;
+            }
+
+            .about-image {
+                margin-bottom: 2rem;
+                max-width: 80%;
+            }
+
+            .about-image::after {
+                display: none;
+            }
+
+            .about-content {
+                text-align: center;
+            }
+
+            .about-content h2 {
+                font-size: 2rem;
+            }
+
+            .skills-grid {
+                grid-template-columns: 1fr;
+                gap: 2rem;
+            }
+
+            .social-links {
+                flex-direction: column;
+                gap: 1rem;
+            }
+
+            .social-links .btn {
+                width: 100%;
+                max-width: 200px;
+                margin: 0 auto;
+            }
+
+            .resume-section {
+                padding: 4rem 1rem 3rem;
+                background: linear-gradient(135deg, #f0f5ff 0%, #ffffff 100%);
+            }
+
+            .resume-card {
+                padding: 2rem 1.5rem;
+                margin: 1rem;
+                border-radius: 15px;
+                box-shadow: 0 5px 20px rgba(0, 123, 255, 0.08);
+            }
+
+            .resume-card h3 {
+                font-size: 1.5rem;
+                margin-bottom: 1rem;
+                padding: 0 0.5rem;
+            }
+
+            .resume-card p {
+                font-size: 1rem;
+                margin-bottom: 1.5rem;
+                padding: 0 0.5rem;
+                line-height: 1.5;
+            }
+
+            .resume-card .btn {
+                width: 100%;
+                max-width: 250px;
+                padding: 0.875rem 1.5rem;
+                font-size: 1rem;
+                justify-content: center;
+                border-radius: 10px;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .resume-section {
+                padding: 3rem 1rem 2rem;
+            }
+
+            .resume-card {
+                margin: 0.5rem;
+                padding: 1.75rem 1.25rem;
+            }
+
+            .resume-card h3 {
+                font-size: 1.35rem;
+            }
+
+            .resume-card p {
+                font-size: 0.95rem;
+                margin-bottom: 1.25rem;
+            }
+
+            .resume-card .btn {
+                padding: 0.75rem 1.25rem;
+                max-width: 220px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="nav-logo">
+                <span class="logo-icon">&lt;/&gt;</span>
+                af.code
+            </a> 
+            <button class="mobile-nav-toggle" aria-controls="nav-links" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <div class="nav-links" id="nav-links" data-visible="false">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="about.html" class="nav-link active">About</a>
+                <a href="education.html" class="nav-link">Education</a>
+                <a href="projects.html" class="nav-link">Projects</a>
+                <a href="contact.html" class="nav-link">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- About Section -->
+    <section class="about-section">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-content fade-up">
+                    <h2>About Me</h2>
+                    <p>Hello, I’m Anastasiia, a UX Designer and Software Developer with a strong foundation in frontend development, blending creativity with technical expertise to craft user-friendly, high-impact digital experiences. My background in HTML, CSS, JavaScript, modern frameworks, and UX research allows me to bring design concepts to life while grounding every decision in real user insights.</p>
+                    <p>Let’s Connect
+                        I’m passionate about intuitive interfaces, thoughtful problem-solving, and seamless collaboration across design and tech teams.
+                        Let’s connect and create something amazing together!</p>
+                    <div class="social-links" style="margin-top: 2rem;">
+                        <a href="/assets/Deepak Resume.pdf" class="btn btn-secondary" style="margin-right: 1rem;">
+                            <i class="fas fa-download"></i>
+                            Download CV
+                        </a>
+                        <a href="contact.html" class="btn btn-primary">
+                            <i class="fas fa-envelope"></i>
+                            Contact Me
+                        </a>
+                    </div>
+                </div>
+                <div class="about-image fade-up">
+                    <img src="Portfolio-min (2) (1).jpg" alt="Anastasiia">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="skills-section">
+       <!-- Skills Section -->
+<section id="skills" style="padding: 50px 0; background-color: #f9f9f9;">
+    <div style="max-width: 1000px; margin: 0 auto; text-align: center;">
+      <h2 style="font-size: 2.5rem; margin-bottom: 40px; color: #333;">My Skills</h2>
+      <div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 40px;">
+  
+        <!-- Skill Item -->
+        <div class="skill-item">
+          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt="HTML5">
+          <span>HTML5</span>
+        </div>
+  
+        <div class="skill-item">
+          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" alt="CSS3">
+          <span>CSS3</span>
+        </div>
+  
+        <div class="skill-item">
+          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="JavaScript">
+          <span>JavaScript</span>
+        </div>
+  
+        <div class="skill-item">
+          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" alt="React">
+          <span>React</span>
+        </div>
+  
+        <div class="skill-item">
+          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" alt="Node.js">
+          <span>Node.js</span>
+        </div>
+  
+        <div class="skill-item">
+          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" alt="Git">
+          <span>Git</span>
+        </div>
+  
+        <div class="skill-item">
+          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" alt="Figma">
+          <span>Figma</span>
+        </div>
+  
+        <div class="skill-item">
+          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="Python">
+          <span>Python</span>
+        </div>
+  
+      </div>
+    </div>
+  </section>
+  
+  <style>
+    .skill-item {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      width: 100px;
+      transition: transform 0.3s ease, filter 0.3s ease;
+      cursor: pointer;
+    }
+  
+    .skill-item img {
+      width: 50px;
+      height: 50px;
+      margin-bottom: 10px;
+      transition: transform 0.3s ease, filter 0.3s ease;
+    }
+  
+    .skill-item span {
+      font-size: 0.9rem;
+      color: #555;
+    }
+  
+    /* Hover Effect */
+    .skill-item:hover {
+      transform: translateY(-10px);
+    }
+  
+    .skill-item:hover img {
+      filter: drop-shadow(0 5px 15px rgba(0, 0, 0, 0.2)) saturate(1.5);
+      transform: scale(1.2);
+    }
+  
+    /* Responsive */
+    @media (max-width: 600px) {
+      .skill-item {
+        width: 80px;
+      }
+  
+      .skill-item img {
+        width: 40px;
+        height: 40px;
+      }
+    }
+  </style>
+  
+       
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>About Me</h3>
+                    <p>I'm a passionate UX Designer and frontend developer dedicated to creating intuitive digital experiences that merge form with function.</p>
+                        <div class="social-links">
+                            <a href="https://github.com/phoenixdev100" class="social-link" aria-label="Visit my github profile"><i class="fab fa-github"></i></a>
+                            <a href="https://linkedin.com/in/phoenixdev100" class="social-link" aria-label="Visit my linkedin profile"><i
+                                    class="fab fa-linkedin"></i></a>
+                            <a href="mailto:ag.filippova@gmail.com" class="social-link" title="Email" aria-label="Email">
+                                <i class="fas fa-envelope"></i>
+                            </a>
+                        </div>
+                </div>
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="projects.html">Projects</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Services</h3>
+                    <ul class="footer-links">
+                        <li><a href="#">Web Development</a></li>
+                        <li><a href="#">UX/UI Design</a></li>
+                       
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Contact</h3>
+                    <ul class="footer-links">
+                        <li><a href="mailto:ag.filippova1@gmail.com">ag.filippova1@gmail.com</a></li>
+                        <li><a href="tel:+14379679060">+1 (437) 967-9060</a></li>
+                        <li>Calgary, Canada</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Anastasiia F. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="js/main.js"></script>
+
+    <script>
+        // Typing animation
+        const textElement = document.querySelector('.typing-text');
+        const phrases = ['UX/UI Designer', 'Software Developer'];
+        let phraseIndex = 0;
+        let charIndex = 0;
+        let isDeleting = false;
+        let isWaiting = false;
+
+        function type() {
+            const currentPhrase = phrases[phraseIndex];
+
+            if (isDeleting) {
+                textElement.textContent = currentPhrase.substring(0, charIndex - 1);
+                charIndex--;
+            } else {
+                textElement.textContent = currentPhrase.substring(0, charIndex + 1);
+                charIndex++;
+            }
+
+            let typeSpeed = isDeleting ? 100 : 200;
+
+            if (!isDeleting && charIndex === currentPhrase.length) {
+                typeSpeed = 2000;
+                isDeleting = true;
+            } else if (isDeleting && charIndex === 0) {
+                isDeleting = false;
+                phraseIndex = (phraseIndex + 1) % phrases.length;
+                typeSpeed = 500;
+            }
+
+            setTimeout(type, typeSpeed);
+        }
+
+        setTimeout(type, 1000);
+    </script>
+</body>
+
+</html>

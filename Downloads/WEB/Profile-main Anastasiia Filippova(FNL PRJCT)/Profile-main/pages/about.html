@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/x-icon" href="images/Profile.jpeg">
+
+    <link rel="stylesheet" href="../styles/styles.css">
+    <link rel="stylesheet" href="../styles/logos.css">
+    <link rel="stylesheet" href="../styles/about.css">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+
+    <script src="../components/header.js" type="text/javascript"></script>
+    <script src="../components/footer.js" type="text/javascript"></script>
+
+    <script src="../scripts/about.js" type="text/javascript"></script>
+    <title>af.code - Resume</title>
+</head>
+
+<body>
+    <div class="mainContainer">
+
+        <header-component></header-component>
+
+        <div class="resumePresentation">
+            <div class="resumeName">
+                <h1>Pedro Kuchak Molina</h1>
+                Software Developer
+            </div>
+            <div class="resumePicture">
+                <div class="introPicture">
+                    <img src="../images/Profile_Front_Face.jpeg" />
+                </div>
+            </div>
+            <div class="resumeAbout">
+                <div class="resumeAboutSocialMedia">
+                    <div class="footerSocialMedias">
+                        <a href="https://www.facebook.com/pedro.molina.353803" class="fa fa-facebook"></a>
+                        <a href="https://www.google.com/search?q=pedro+henrique+kuckak+molina&sca_esv=23cc6f897c9df544&sxsrf=AHTn8zqP12f1NuzNXk5Px9Lslo3gcX3gIg%3A1740778603880&source=hp&ei=ayzCZ4niMuX00PEP44arqQs&iflsig=ACkRmUkAAAAAZ8I6e-krzznyHID6VfVb5BjnE6oPu0z-&oq=pedro&gs_lp=Egdnd3Mtd2l6IgVwZWRybyoCCAAyBBAjGCcyBBAjGCcyCBAuGIAEGLEDMggQABiABBixAzILEAAYgAQYsQMYgwEyCxAAGIAEGLEDGIMBMggQABiABBixAzIIEC4YgAQYsQMyCBAAGIAEGLEDMggQLhiABBixA0i4DlCKBFjFB3ABeACQAQCYAVKgAfECqgEBNbgBA8gBAPgBAZgCBqAClQOoAgrCAgcQIxgnGOoCwgIKECMYgAQYJxiKBcICCxAuGIAEGNEDGMcBwgIOEC4YgAQYsQMY0QMYxwHCAg4QLhiABBixAxiDARiKBcICBRAAGIAEwgIREC4YgAQYsQMY0QMYgwEYxwHCAgsQABiABBixAxjJA8ICCxAAGIAEGJIDGIoFmAML8QUVYEw7jYPSqJIHATagB5hG&sclient=gws-wiz"
+                            class="fa fa-google"></a>
+                        <a href="https://www.linkedin.com/in/pedro-molina-pono/" class="fa fa-linkedin"></a>
+                        <a href="https://www.instagram.com/pedro.kuchak/" class="fa fa-instagram"></a>
+                        <a href="https://github.com/pedromolina1986" class="fa fa-github"></a>
+
+                    </div>
+                </div>
+                <div class="resumeAboutText">
+
+                    I specialize in building scalable, high-performance software solutions across industries, with a
+                    particular focus on IoT and digital transformation. From spearheading the design and
+                    implementation of the Smart Jack IoT device, which is transforming civil engineering practices,
+                    to integrating enterprise-level ERP systems for major Brazilian marketplaces, I bring a hands-on
+                    approach to problem-solving and a deep understanding of both technical and business needs.
+
+                </div>
+                <div class="resumeAboutButtons">
+                    <!--
+                        printResume: Function to print resume and generate file
+                        source: scripts/about.js
+                    -->
+                    <button onclick="printResume()">Download CV</button>
+                    <button onclick="window.location.href='./contact.html'">Contact Me</button>
+                </div>
+            </div>
+        </div>
+        <div class="resumeExperience">
+            <h2>Experience</h2>
+            <div id="resumeExperienceDetails" class="resumeExperienceDetails">
+                <!--
+                    fillExperience: Function to fill experience dynamically
+                    source: scripts/about.js
+                -->
+                <script>fillExperience();</script>
+            </div>
+        </div>
+        <div class="resumeSkills">
+            <h2>Skills</h2>
+            <div class="resumeSkillsCard">
+                <h2>Professional</h2>
+                <div class="resumeSkillsCardList">
+                    <div class="resumeSkillsCardListItem">
+                        <div class="resumeSkillsCardListItemTitle">
+                            <h4>Back-End</h4>
+                            <h4>90%</h4>
+                        </div>
+                        <div class="resumeSkillsCardListItemProgressBar90"></div>
+                    </div>
+                    <div class="resumeSkillsCardListItem">
+                        <div class="resumeSkillsCardListItemTitle">
+                            <h4>Front-End</h4>
+                            <h4>90%</h4>
+                        </div>
+                        <div class="resumeSkillsCardListItemProgressBar90"></div>
+                    </div>
+                    <div class="resumeSkillsCardListItem">
+                        <div class="resumeSkillsCardListItemTitle">
+                            <h4>Mobile</h4>
+                            <h4>90%</h4>
+                        </div>
+                        <div class="resumeSkillsCardListItemProgressBar90"></div>
+                    </div>
+                    <div class="resumeSkillsCardListItem">
+                        <div class="resumeSkillsCardListItemTitle">
+                            <h4>Database</h4>
+                            <h4>90%</h4>
+                        </div>
+                        <div class="resumeSkillsCardListItemProgressBar90"></div>
+                    </div>
+                    <div class="resumeSkillsCardListItem">
+                        <div class="resumeSkillsCardListItemTitle">
+                            <h4>IoT</h4>
+                            <h4>70%</h4>
+                        </div>
+                        <div class="resumeSkillsCardListItemProgressBar70"></div>
+                    </div>
+
+
+                </div>
+
+            </div>
+            <div class="resumeSkillsCard">
+                <h2>Personal</h2>
+                <div class="resumeSkillsCardList">
+                    <div class="resumeSkillsCardListItem">
+                        <div class="resumeSkillsCardListItemTitle">
+                            <h4>Adaptability</h4>
+                            <h4>100%</h4>
+                        </div>
+                        <div class="resumeSkillsCardListItemProgressBar100"></div>
+                    </div>
+                    <div class="resumeSkillsCardListItem">
+                        <div class="resumeSkillsCardListItemTitle">
+                            <h4>Teamwork</h4>
+                            <h4>100%</h4>
+                        </div>
+                        <div class="resumeSkillsCardListItemProgressBar100"></div>
+                    </div>
+                    <div class="resumeSkillsCardListItem">
+                        <div class="resumeSkillsCardListItemTitle">
+                            <h4>Communication</h4>
+                            <h4>90%</h4>
+                        </div>
+                        <div class="resumeSkillsCardListItemProgressBar90"></div>
+                    </div>
+                    <div class="resumeSkillsCardListItem">
+                        <div class="resumeSkillsCardListItemTitle">
+                            <h4>Time-management</h4>
+                            <h4>90%</h4>
+                        </div>
+                        <div class="resumeSkillsCardListItemProgressBar90"></div>
+                    </div>
+                    <div class="resumeSkillsCardListItem">
+                        <div class="resumeSkillsCardListItemTitle">
+                            <h4>Leadership</h4>
+                            <h4>100%</h4>
+                        </div>
+                        <div class="resumeSkillsCardListItemProgressBar100"></div>
+                    </div>
+
+
+                </div>
+
+            </div>
+            <div class="resumeSkillsCard">
+                <h2>Language</h2>
+                <div class="resumeSkillsCardList">
+                    <div class="resumeSkillsCardListItem">
+                        <div class="resumeSkillsCardListItemTitle">
+                            <h4>English</h4>
+                            <h4>90%</h4>
+                        </div>
+                        <div class="resumeSkillsCardListItemProgressBar90"></div>
+                    </div>
+                    <div class="resumeSkillsCardListItem">
+                        <div class="resumeSkillsCardListItemTitle">
+                            <h4>Spanish</h4>
+                            <h4>50%</h4>
+                        </div>
+                        <div class="resumeSkillsCardListItemProgressBar50"></div>
+                    </div>
+                    <div class="resumeSkillsCardListItem">
+                        <div class="resumeSkillsCardListItemTitle">
+                            <h4>Portuguese (Native)</h4>
+                            <h4>100%</h4>
+                        </div>
+                        <div class="resumeSkillsCardListItemProgressBar100"></div>
+                    </div>
+                    <div class="resumeSkillsCardListItem">
+                        <div class="resumeSkillsCardListItemTitle">
+                            <h4>French</h4>
+                            <h4>20%</h4>
+                        </div>
+                        <div class="resumeSkillsCardListItemProgressBar20"></div>
+                    </div>
+                    <div class="resumeSkillsCardListItem">
+                        <div class="resumeSkillsCardListItemTitle">
+                            <h4>Japanese</h4>
+                            <h4>10%</h4>
+                        </div>
+                        <div class="resumeSkillsCardListItemProgressBar10"></div>
+                    </div>
+
+
+                </div>
+
+            </div>
+        </div>
+
+        <footer-component></footer-component>
+    </div>
+
+</body>
+
+</html>

@@ -1,0 +1,169 @@
+.hero-no-bg {
+  background: none !important;  /* убираем фон */
+}
+.hero-section {
+  padding: 80px 0;
+  background: #000; /* если нужно */
+}
+
+/* GRID */
+
+.hero-grid-resume {
+  display: flex;
+  flex-wrap: wrap; /* для респонсива */
+  gap: 20px; /* расстояние между колонками */
+  padding: 0 60px; /* отступы по краям */
+  box-sizing: border-box;
+
+}
+.hero-left {
+  display: flex;
+  flex-direction: column;
+  justify-content: center; /* центр по вертикали */
+  align-items: center;     /* центр по горизонтали */
+  text-align: center;
+}
+
+ 
+
+.hero-left,
+.hero-right {
+   display: flex;
+  flex-direction: column;
+  flex: 1 1 0; /* равные колонки */
+  min-width: 280px; /* минимальная ширина для мобильных */
+
+}
+.hero-left h1 {
+  font-weight: 700;                  /* толщина шрифта */
+  font-size: 48px;                   /* размер */
+  letter-spacing: -1px;
+  line-height: 0.9; /* уменьшаем интервал между строками */
+
+}
+
+.lead {
+  font-weight: 400;                  /* толщина шрифта */
+  font-size: 24px;                   /* размер */
+  letter-spacing: -1px;
+  color: var(--main-text-color)
+}
+ .myName {color:#FF66FF}
+
+/* Для очень маленьких экранов делаем колонки вертикальными */
+@media (max-width: 768px) {
+  .hero-grid-resume {
+    flex-direction: column;
+    gap: 0px;
+    padding: 0 20px;
+  
+  }
+}
+
+
+/* Адаптив */
+@media (max-width: 900px) {
+  .hero {
+    flex-direction: column;
+    text-align: center;
+    gap: 30px;
+  }
+
+  .hero-left, .hero-right {
+    flex: unset;
+    width: 100%;
+    margin-top: 40px;
+  }
+
+  .hero-left h1 {
+    font-size: 36px;
+  }
+}
+
+/* Квадратная картинка */
+.hero-image {
+  width: 100%;
+  max-width: 420px;
+  aspect-ratio: 1 / 1;
+  overflow: hidden;
+  border-radius: 16px;
+}
+
+.hero-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* Текст */
+.hero-content h2 {
+  font-size: 36px;
+  font-weight: 600;
+  color: #00ff99;
+  margin-bottom: 20px;
+}
+
+.hero-content p {
+  color: #fff;
+  line-height: 1.7;
+  font-size: 17px;
+  margin-bottom: 22px;
+  text-align: justify;
+  text-justify: inter-word;
+}
+
+/* Кнопки */
+.hero-actions .btn-ghost {
+  display: inline-block;
+  padding: 12px 26px;
+  background: #00ff99;
+  color: #000;
+  border-radius: 6px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: transform .2s, box-shadow .2s;
+  justify-content:left;
+}
+
+
+
+/* Адаптив */
+@media (max-width: 900px) {
+  .hero-grid {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+
+  .hero-image {
+    margin: 0 auto;
+  }
+
+  .hero-content {
+    text-align: center;
+  }
+
+  .hero-content p {
+    text-align: justify;
+  }
+}
+  
+  .skill-list li,
+.tools-grid .tool {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 18px;
+}
+
+.tools-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.tool i,
+.skill-list i {
+  color: #FF66FF; /* можно поставить неоновый розовый для стиля */
+  font-size: 24px;
+}

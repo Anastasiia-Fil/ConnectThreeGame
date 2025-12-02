@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Software Developer & UX/UI Designer. View my portfolio showcasing projects.">
+    <meta name="keywords" content="Software Developer, Full Stack Developer,  Web Development, Portfolio, fil.dev">
+    <meta name="author" content="Deepak">
+    <meta name="robots" content="index, follow">
+    <meta property="og:title" content="Software Developer & UX/UI Designer/fil.dev">
+    <meta property="og:description" content="Software Developer & UX/UI Designer">
+    <meta property="og:type" content="website">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Software Developer & UX/UI Designer/fil.dev">
+    <meta name="twitter:description" content="Software Developer & AI Engineer specializing in full-stack development and AI solutions">
+    <link rel="canonical" href="index.html">
+    <title>Software Developer & UX/UI Designer/fil.dev</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="canonical" href="https://phoenixdev100.tech/index.html" />
+    <style>
+        .hero-section {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            background: linear-gradient(135deg, #3474be 0%, #ffffff 50%, #f0f7ff 100%);
+            padding: 6rem 0;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 2;
+            text-align: center;
+        }
+
+        .hero-title {
+            font-size: 4rem;
+            margin-bottom: 1.5rem;
+            line-height: 1.2;
+        }
+
+        .hero-subtitle {
+            font-size: 1.5rem;
+            color: var(--text-light);
+            margin-bottom: 2rem;
+        }
+
+        .hero-buttons {
+            display: flex;
+            gap: 1rem;
+            justify-content: center;
+            margin-top: 2rem;
+            
+            
+        }
+        
+
+        .featured-section {
+            padding: 6rem 0;
+            background: white;
+        }
+
+        .featured-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+
+        .featured-card {
+            padding: 2rem;
+            border-radius: 16px;
+            background: white;
+            box-shadow: var(--shadow-md);
+            transition: all 0.3s ease;
+            text-align: center;
+        }
+
+        .featured-card:hover {
+            transform: translateY(-10px);
+            box-shadow: var(--shadow-lg);
+        }
+
+        .featured-icon {
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            background: var(--gradient-primary);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 1.5rem;
+        }
+
+        .featured-icon i {
+            font-size: 1.5rem;
+            color: white;
+        }
+
+        .stats-section {
+            padding: 4rem 0;
+            background: var(--gradient-primary);
+            color: white;
+        }
+
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 2rem;
+            text-align: center;
+        }
+
+        .stat-item h3 {
+            font-size: 2.5rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .typing-text {
+            border-right: 3px solid;
+            animation: cursor-blink 0.75s step-end infinite;
+            white-space: nowrap;
+            overflow: hidden;
+        }
+
+        @keyframes cursor-blink {
+
+            from,
+            to {
+                border-color: transparent
+            }
+
+            50% {
+                border-color: var(--primary-color);
+            }
+        }
+
+        .typing-container {
+            display: inline-block;
+            min-height: 60px;
+        }
+
+        @media (max-width: 768px) {
+            .featured-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .stats-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .hero-title {
+                font-size: 3rem;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="nav-logo">
+                <span class="logo-icon">&lt;/&gt;</span>
+                af.code
+            </a>            
+            <button class="mobile-nav-toggle" aria-controls="nav-links" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <div class="nav-links" id="nav-links" data-visible="false">
+                <a href="index.html" class="nav-link active">Home</a>
+                <a href="about.html" class="nav-link">About</a>
+                <a href="education.html" class="nav-link">Education</a>
+                <a href="projects.html" class="nav-link">Projects</a>
+                <a href="contact.html" class="nav-link">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-section">
+        <div class="container">
+            <div class="hero-content fade-up">
+                <h2 class="hero-title">
+                    Hi, I'm <span style="color: var(--primary-color);">Anastasiia </span>
+                </h2>
+                <div class="typing-container">
+                    <h2 class="typing-text"></h2>
+                </div>
+                <p class="hero-subtitle">
+                      UX/UI  Designer and Software Developer based in Canada. With a creative spirit and an eye for detail, I specialize in crafting user-centric and visually appealing digital experiences.
+                </p>
+                <div class="hero-buttons">
+                    <a href="projects.html" class="btn btn-primary">
+                        <span class="icon-branch">⎇</span>
+                        View Projects
+                    </a>
+                    <a href="contact.html" class="btn btn-secondary">
+                        <i class="fas fa-envelope"></i>
+                        Contact Me
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+   <!-- Featured Section -->
+   <section class="featured-section">
+    <div class="container">
+        <h2 class="section-title fade-up">What I Do</h2>
+        <div class="featured-grid">
+            <div class="featured-card fade-up">
+                <div class="featured-icon">
+                    <i class="fas fa-laptop-code"></i>
+                </div>
+                <h3>UX/UI Design</h3>
+                <p>I design intuitive, modern interfaces focused on clarity, usability, and visual balance. My work combines clean aesthetics with user-centered thinking to create seamless digital experiences across web and mobile.</p>
+            </div>
+            <div class="featured-card fade-up">
+                <div class="featured-icon">
+                    <i class="fas fa-brain"></i>
+                </div>
+                <h3>Software Development</h3>
+                <p>I build responsive, efficient, and scalable front-end solutions using modern web technologies. My development process blends clean code, performance optimization, and design-driven engineering.</p>
+            </div>
+            <div class="featured-card fade-up">
+                <div class="featured-icon">
+                    <i class="fas fa-cloud"></i>
+                </div>
+                <h3>User Research</h3>
+                <p>I conduct qualitative and quantitative user research to uncover real behaviors, needs, and pain points. These insights guide my design and development decisions to ensure every solution is grounded in user reality.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+ 
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>About Me</h3>
+                    <p>I'm a passionate UX Designer and frontend developer dedicated to creating intuitive digital experiences that merge form with function.</p>
+                        <div class="social-links">
+                            <a href="https://github.com/phoenixdev100" class="social-link" aria-label="Visit my github profile"><i class="fab fa-github"></i></a>
+                            <a href="https://linkedin.com/in/phoenixdev100" class="social-link" aria-label="Visit my linkedin profile"><i
+                                    class="fab fa-linkedin"></i></a>
+                            <a href="mailto:ag.filippova@gmail.com" class="social-link" title="Email" aria-label="Email">
+                                <i class="fas fa-envelope"></i>
+                            </a>
+                        </div>
+                </div>
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="projects.html">Projects</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Services</h3>
+                    <ul class="footer-links">
+                        <li><a href="#">Web Development</a></li>
+                        <li><a href="#">UX/UI Design</a></li>
+                       
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Contact</h3>
+                    <ul class="footer-links">
+                        <li><a href="mailto:ag.filippova1@gmail.com">ag.filippova1@gmail.com</a></li>
+                        <li><a href="tel:+14379679060">+1 (437) 967-9060</a></li>
+                        <li>Calgary, Canada</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Anastasiia F. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="js/main.js"></script>
+
+    <script>
+        // Typing animation
+        const textElement = document.querySelector('.typing-text');
+        const phrases = ['UX/UI Designer', 'Software Developer'];
+        let phraseIndex = 0;
+        let charIndex = 0;
+        let isDeleting = false;
+        let isWaiting = false;
+
+        function type() {
+            const currentPhrase = phrases[phraseIndex];
+
+            if (isDeleting) {
+                textElement.textContent = currentPhrase.substring(0, charIndex - 1);
+                charIndex--;
+            } else {
+                textElement.textContent = currentPhrase.substring(0, charIndex + 1);
+                charIndex++;
+            }
+
+            let typeSpeed = isDeleting ? 100 : 200;
+
+            if (!isDeleting && charIndex === currentPhrase.length) {
+                typeSpeed = 2000;
+                isDeleting = true;
+            } else if (isDeleting && charIndex === 0) {
+                isDeleting = false;
+                phraseIndex = (phraseIndex + 1) % phrases.length;
+                typeSpeed = 500;
+            }
+
+            setTimeout(type, typeSpeed);
+        }
+
+        setTimeout(type, 1000);
+    </script>
+</body>
+
+</html>

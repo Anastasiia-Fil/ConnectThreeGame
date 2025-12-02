@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Anastasia Design Portfolio</title>
+    <meta name="description" content="Portfolio of Anastasia: UX & Frontend Design Projects">
+    <link rel="stylesheet" href="main.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container header-grid">
+
+        <div class="brand">
+            <!-- BURGER BUTTON -->
+            <div class="burger" id="burger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+
+            <a href="index.html">Anastasia<span class="dot">.</span></a>
+        </div>
+
+        <nav class="site-nav" id="nav">
+            <a href="html-cheatsheet.html">HTML Cheat Sheet</a>
+            <a href="hobbies.html">Resume & Hobbies</a>
+            <a href="#projects">Projects</a>
+        </nav>
+
+    </div>
+</header>
+
+<main id="main">
+    <!-- HERO SECTION -->
+    <section class="hero">
+        <div class="container hero-grid">
+            <div class="hero-text">
+                <p class="eyebrow">Hi — I’m</p>
+                <h1 class="hero-title">Anastasia<br><span class="accent">Design</span></h1>
+                <p class="lead">UX & Frontend designer. I create clean, human-centered interfaces and delightful micro-interactions.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- PROJECTS SECTION -->
+    <section id="projects" class="projects">
+        <div class="container">
+            <h2 class="section-title">Projects</h2>
+            <div class="projects-grid">
+                <a class="project-card" href="#" target="_blank">
+                    <img src="https://picsum.photos/400/250?random=10" alt="Project 1">
+                    <h3>Project 1</h3>
+                    <p>Redesign of web onboarding flow.</p>
+                </a>
+                <a class="project-card" href="#" target="_blank">
+                    <img src="https://picsum.photos/400/250?random=11" alt="Project 2">
+                    <h3>Project 2</h3>
+                    <p>Design system for SaaS product.</p>
+                </a>
+                <a class="project-card" href="#" target="_blank">
+                    <img src="https://picsum.photos/400/250?random=12" alt="Project 3">
+                    <h3>Project 3</h3>
+                    <p>Portfolio website with minimal animations.</p>
+                </a>
+            </div>
+        </div>
+    </section>
+</main>
+
+<footer class="site-footer">
+    <div class="container">
+        <p>© <span id="year"></span> Anastasia — All Rights Reserved</p>
+    </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
+
