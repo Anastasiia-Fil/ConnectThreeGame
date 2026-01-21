@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+    <script>
+        "use strict"
+        const age = 18;
+        const canvote = age>=18?"yes you can vote":"No you cant vote";
+        console.log(canvote);
+
+        //named function
+        function print(){
+            console.log("Hello");
+        }
+        print()
+
+        const print2 = function(){
+            console.log("hello again");
+        }
+        print2()
+
+        const firstname = "Aron"
+        function print3(firstname){
+            console.log(`Hello ${firstname}`);
+        }
+
+        function print4(firstname){
+            return `Hello ${firstname}`;
+        }
+
+       console.log(print4("Alex"));
+       let display
+       display = print4(firstname);
+       console.log(display);
+
+    </script>
+</body>
+</html>
